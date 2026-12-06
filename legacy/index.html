@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AccesoLegal | Tu caso resuelto primero, pagas después</title>
+  <meta name="description" content="Abogacía completa y accesible. Resolvemos tu caso primero y lo pagas después en abonos semanales desde $150, sin anticipo.">
+  <meta name="theme-color" content="#12060A">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Fondo: esferas difuminadas + grano -->
+<div class="bg" aria-hidden="true">
+  <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  <span class="grain"></span>
+</div>
+<div class="spot" aria-hidden="true"></div>
+
+<!-- Íconos -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-laboral" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18M11 13v2h2v-2"/></symbol>
+  <symbol id="i-familiar" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><circle cx="17" cy="9" r="2.2"/><path d="M3 20v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1"/><path d="M15.6 14.3A3.6 3.6 0 0 1 21 17.4V20"/></symbol>
+  <symbol id="i-penal" viewBox="0 0 24 24"><g transform="rotate(-45 12 12)"><rect x="7" y="3" width="10" height="5" rx="1.5"/><path d="M12 8v10"/></g><path d="M13 21h8"/></symbol>
+  <symbol id="i-civil" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-inmob" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></symbol>
+  <symbol id="i-suces" viewBox="0 0 24 24"><path d="M15 3H7a3 3 0 0 0-3 3v1h4"/><path d="M8 6v12a3 3 0 0 0 3 3h7a3 3 0 0 0 3-3v-1H11"/><path d="M15 3a3 3 0 0 1 3 3v11M11 9h4M11 13h4"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M4 7h16"/><path d="M4 7l-2.5 6a2.5 2.5 0 0 0 5 0zM20 7l-2.5 6a2.5 2.5 0 0 0 5 0z"/><circle cx="12" cy="4" r="1"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15h3"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.7 7.4L3 21l1.6-5A8.5 8.5 0 1 1 21 12z"/><path d="M8.5 10.5h7M8.5 14h4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</svg>
+
+<header class="nav">
+  <div class="nav__in glass">
+    <a class="brand" href="#inicio" aria-label="AccesoLegal, inicio">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <span><b>AccesoLegal</b><small>Defensa · Acceso · Justicia</small></span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Principal">
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#calculadora">Tu plan</a>
+      <a href="#areas">Áreas</a>
+      <a href="#abogado">Tu abogado</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
+    <a class="btn-outline nav__cta" href="#contacto">Agenda tu caso <svg class="ico"><use href="#i-arrow"/></svg></a>
+    <button class="menu-btn" type="button" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><svg class="ico"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="mega reveal">Justicia <span class="grad">sin anticipos.</span></h1>
+      <p class="mega-sub reveal">Primero resolvemos tu caso. Después pagas a tu ritmo.</p>
+
+      <div class="frame glass reveal">
+        <div class="frame__left">
+          <p class="eyebrow">Abogacía completa</p>
+          <h2 class="hero__h">Defensa legal que <em>sí</em> puedes pagar</h2>
+          <p class="lead">Acordamos un presupuesto por escrito, llevamos tu caso hasta el final y, ya resuelto, lo pagas en abonos semanales desde $150.</p>
+          <div class="cta">
+            <a class="btn-main" href="#contacto">Cuéntanos tu caso <svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+          <ul class="stats">
+            <li><b data-count="0" data-prefix="$">$0</b><span>De anticipo</span></li>
+            <li><b data-count="150" data-prefix="$">$150</b><span>Abono desde / semana</span></li>
+            <li><b data-count="100" data-suffix="%">100%</b><span>Del proceso contigo</span></li>
+          </ul>
+        </div>
+
+        <div class="stage">
+          <div class="arch" id="arch">
+            <img class="arch__fallback" src="assets/balanza.svg" alt="Balanza de la justicia">
+            <canvas id="scales3d" role="img" aria-label="Balanza de la justicia en 3D"></canvas>
+          </div>
+          <div class="stage__side">
+            <p class="stage__txt">Justicia<br> que sí<br> puedes<br> pagar</p>
+            <a class="round-btn" href="#como-funciona" aria-label="Ver cómo funciona"><svg class="ico"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+
+        <div class="frame__cards">
+          <a class="mini glass tilt" href="#areas"><span class="mini__ico"><svg class="ico"><use href="#i-laboral"/></svg></span><span class="mini__lbl">Laboral <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+          <a class="mini glass tilt" href="#areas"><span class="mini__ico mini__ico--c"><svg class="ico"><use href="#i-familiar"/></svg></span><span class="mini__lbl">Familiar <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+          <a class="mini glass tilt" href="#areas"><span class="mini__ico"><svg class="ico"><use href="#i-penal"/></svg></span><span class="mini__lbl">Penal <svg class="ico"><use href="#i-arrow"/></svg></span></a>
+        </div>
+      </div>
+
+      <!-- Pilares, como las muestras de color de la referencia -->
+      <div class="swatches reveal">
+        <div class="sw sw--1"><svg class="ico"><use href="#i-shield"/></svg><div><b>Sin anticipo</b><small>No pagas nada para empezar</small></div></div>
+        <div class="sw sw--2"><svg class="ico"><use href="#i-civil"/></svg><div><b>Precio por escrito</b><small>Sabes el total desde el día uno</small></div></div>
+        <div class="sw sw--3"><svg class="ico"><use href="#i-calendar"/></svg><div><b>Abonos semanales</b><small>De $150 a $350, tú eliges</small></div></div>
+        <div class="sw sw--4"><svg class="ico"><use href="#i-scale"/></svg><div><b>Abogado titulado</b><small>Con cédula profesional</small></div></div>
+      </div>
+      <p class="tagline">Defensa legal · Pagos a tu ritmo · Para todos</p>
+    </div>
+  </section>
+
+  <!-- CÓMO FUNCIONA -->
+  <section id="como-funciona" class="sec sec--light">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <p class="kicker">Cómo funciona</p>
+        <h2>Tres pasos. <em>Cero</em> letra chiquita.</h2>
+        <p>Así trabajamos para que el dinero no sea lo que te deje sin defensa.</p>
+      </div>
+      <ol class="steps reveal">
+        <li class="step glass tilt">
+          <span class="step__ico"><svg class="ico"><use href="#i-chat"/></svg></span>
+          <span class="step__n">01</span>
+          <h3>Cuéntanos tu caso</h3>
+          <p>Platicamos por WhatsApp o en persona. Revisamos tu situación y te decimos qué se puede hacer.</p>
+        </li>
+        <li class="step glass tilt">
+          <span class="step__ico"><svg class="ico"><use href="#i-civil"/></svg></span>
+          <span class="step__n">02</span>
+          <h3>Firmamos tu presupuesto</h3>
+          <p>Te damos el costo total por escrito y eliges el abono semanal que te acomoda, de $150 a $350.</p>
+        </li>
+        <li class="step glass tilt">
+          <span class="step__ico"><svg class="ico"><use href="#i-check"/></svg></span>
+          <span class="step__n">03</span>
+          <h3>Resolvemos y pagas después</h3>
+          <p>Llevamos tu caso hasta el final. Ya resuelto, empiezas a pagar en abonos semanales.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CALCULADORA -->
+  <section id="calculadora" class="sec sec--calc">
+    <span class="orb o1" aria-hidden="true"></span>
+    <span class="orb o2" aria-hidden="true"></span>
+    <span class="orb o3" aria-hidden="true"></span>
+    <div class="wrap calc">
+      <div class="reveal">
+        <p class="kicker">Calculadora</p>
+        <h2 class="h2">Arma tu <em>plan</em> de pagos</h2>
+        <p class="muted">Mueve los controles y mira cuánto pagarías. Los montos son de ejemplo; tu presupuesto real se acuerda por escrito.</p>
+        <form class="sliders glass" id="calc" onsubmit="return false">
+          <label for="monto"><span>Presupuesto del caso</span><output id="montoOut">$20,000</output></label>
+          <input id="monto" type="range" min="5000" max="60000" step="1000" value="20000">
+          <label for="abono"><span>Abono semanal</span><output id="abonoOut">$200</output></label>
+          <input id="abono" type="range" min="150" max="350" step="10" value="200">
+        </form>
+      </div>
+
+      <div class="ccard tilt reveal" data-tilt="5">
+        <svg class="ico ccard__mark"><use href="#i-scale"/></svg>
+        <h3>Tu plan</h3>
+        <hr>
+        <dl class="crows">
+          <dt>Presupuesto</dt><dd id="rMonto">$20,000</dd>
+          <dt>Abono</dt><dd id="rAbono">$200 / semana</dd>
+          <dt>Plazo</dt><dd id="rPlazo">100 semanas · 23 meses aprox.</dd>
+          <dt>Anticipo</dt><dd>$0</dd>
+        </dl>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <a class="btn-glass" id="planBtn" href="https://wa.me/520000000000" target="_blank" rel="noopener">Lo quiero así</a>
+        <p class="ccard__note">Sin intereses en este ejemplo. Empiezas a pagar cuando tu caso esté resuelto.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ÁREAS -->
+  <section id="areas" class="sec">
+    <div class="wrap">
+      <div class="sec__head reveal">
+        <p class="kicker">Áreas de práctica</p>
+        <h2>¿En qué te <em>defendemos</em>?</h2>
+        <p>Áreas de ejemplo; se ajustarán a lo que atiende el despacho.</p>
+      </div>
+      <div class="areas reveal">
+        <article class="area glass tilt"><span class="area__ico"><svg class="ico"><use href="#i-laboral"/></svg></span><h3>Laboral</h3><p>Despidos injustificados, finiquitos, liquidaciones y demandas laborales.</p></article>
+        <article class="area glass tilt"><span class="area__ico area__ico--c"><svg class="ico"><use href="#i-familiar"/></svg></span><h3>Familiar</h3><p>Divorcios, pensión alimenticia, guarda y custodia, convivencias.</p></article>
+        <article class="area glass tilt"><span class="area__ico"><svg class="ico"><use href="#i-penal"/></svg></span><h3>Penal</h3><p>Defensa en procesos penales y acompañamiento desde la denuncia.</p></article>
+        <article class="area glass tilt"><span class="area__ico area__ico--c"><svg class="ico"><use href="#i-civil"/></svg></span><h3>Civil</h3><p>Contratos, cobros, arrendamientos y reclamaciones por daños.</p></article>
+        <article class="area glass tilt"><span class="area__ico"><svg class="ico"><use href="#i-inmob"/></svg></span><h3>Inmobiliario</h3><p>Escrituración, regularización de predios y juicios de propiedad.</p></article>
+        <article class="area glass tilt"><span class="area__ico area__ico--c"><svg class="ico"><use href="#i-suces"/></svg></span><h3>Sucesiones</h3><p>Testamentos, juicios intestamentarios y herencias.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOGADO -->
+  <section id="abogado" class="sec">
+    <img class="column-deco" src="assets/columna.svg" alt="" aria-hidden="true">
+    <div class="wrap lawyer">
+      <div class="portrait reveal">
+        <div class="portrait__arch"><img src="assets/abogado.svg" alt="Foto del abogado (pendiente)"></div>
+        <span class="chip glass c1"><svg class="ico"><use href="#i-shield"/></svg> Cédula 0000000</span>
+        <span class="chip glass c2"><svg class="ico"><use href="#i-clock"/></svg> +00 años de experiencia</span>
+      </div>
+      <div class="reveal">
+        <p class="kicker">Conoce a tu abogado</p>
+        <h2 class="h2">Lic. Nombre <em>Apellido</em></h2>
+        <p class="role">Abogado litigante · Fundador de AccesoLegal</p>
+        <p class="muted">Aquí irá la biografía: formación, años de experiencia, tipo de casos que ha llevado y por qué decidió crear AccesoLegal para que la justicia esté al alcance de todos.</p>
+        <p class="muted">Texto de plantilla. Lo sustituiremos con la información real del abogado.</p>
+        <ul class="tags">
+          <li>Litigio</li><li>Juicios orales</li><li>Mediación</li><li>Asesoría</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="sec">
+    <div class="wrap narrow">
+      <div class="sec__head reveal">
+        <p class="kicker">Preguntas frecuentes</p>
+        <h2>Lo que todos <em>preguntan</em></h2>
+      </div>
+      <div class="faq reveal">
+        <details class="glass"><summary>¿De verdad no pago nada al inicio?</summary><p>Así es. El presupuesto se acuerda al inicio, pero los abonos empiezan cuando tu caso queda resuelto. Los gastos externos (derechos, peritajes, copias certificadas) están por confirmar.</p></details>
+        <details class="glass"><summary>¿Cuánto tiempo tardaré en pagar?</summary><p>Depende del presupuesto y del abono que elijas. Por ejemplo, $20,000 en abonos de $200 son 100 semanas. Usa la calculadora para ver tu caso.</p></details>
+        <details class="glass"><summary>¿Hay intereses o penalizaciones?</summary><p>Por confirmar con el despacho. Todo quedará por escrito antes de empezar.</p></details>
+        <details class="glass"><summary>¿Qué pasa si mi caso no se resuelve a mi favor?</summary><p>Por confirmar con el despacho. Esta condición se definirá en el contrato.</p></details>
+        <details class="glass"><summary>¿Cómo empiezo?</summary><p>Escríbenos por WhatsApp o llámanos. Te respondemos y revisamos tu caso.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="sec">
+    <div class="wrap">
+      <div class="cta-panel glass reveal">
+        <div>
+          <p class="kicker">Contacto</p>
+          <h2 class="h2">Hablemos de tu <em>caso</em></h2>
+          <p class="muted">Cuéntanos qué pasó. Te decimos qué se puede hacer y cuánto costaría, sin compromiso.</p>
+          <div class="cta">
+            <a class="btn-main" href="https://wa.me/520000000000" target="_blank" rel="noopener"><svg class="ico"><use href="#i-chat"/></svg> WhatsApp</a>
+            <a class="btn-outline" href="tel:+520000000000"><svg class="ico"><use href="#i-phone"/></svg> Llamar</a>
+          </div>
+          <ul class="contact">
+            <li><svg class="ico"><use href="#i-mail"/></svg> contacto@accesolegal.com.mx</li>
+            <li><svg class="ico"><use href="#i-pin"/></svg> Calle Ejemplo 123, Col. Centro, Ciudad</li>
+            <li><svg class="ico"><use href="#i-clock"/></svg> Lunes a viernes, 9:00 a 18:00</li>
+          </ul>
+        </div>
+        <img class="gavel" src="assets/mazo.svg" alt="Mazo de juez">
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <a class="brand" href="#inicio"><img src="assets/logo.svg" alt="" width="32" height="32"><span><b>AccesoLegal</b></span></a>
+    <p>© <span id="y">2026</span> AccesoLegal · <a href="#">Aviso de privacidad</a> · <a href="#">Términos</a></p>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/520000000000" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg class="ico"><use href="#i-chat"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js" defer></script>
+<script src="scales3d.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
